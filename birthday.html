@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Himaluuu 💛</title>
+  <style>
+    :root {
+      --bg-start: #fff8e6;
+      --bg-end:   #fde9ef;
+      --card:     #ffffff;
+      --text:     #3a2f2f;
+      --muted:    #6b5f5f;
+      --accent:   #f7cdd7;
+      --accent-2: #ffedac;
+      --shadow:   0 12px 30px rgba(0, 0, 0, 0.08);
+      --shadow-soft: 0 8px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+      min-height: 100vh;
+    }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 24px; }
+    h1, h2 { margin: 0 0 12px; }
+    p { margin: 0 0 10px; line-height: 1.6; color: var(--muted); }
+
+    /* Gate */
+    .gate-wrap {
+      position: fixed; inset: 0;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+      z-index: 50;
+    }
+    .gate-card {
+      background: var(--card);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+      text-align: center;
+      width: min(500px, 90vw);
+    }
+    .gate-title { font-size: 26px; font-weight: 700; }
+    .gate-subtitle { margin-top: 8px; }
+    .gate-subtitle-2 { margin-top: 6px; font-style: italic; color: #a0586a; }
+    .gate-form { margin-top: 18px; display: grid; gap: 12px; }
+    .input {
+      padding: 10px; border-radius: 10px; border: 1px solid #ddd;
+      box-shadow: var(--shadow-soft); font-size: 15px;
+    }
+    .btn {
+      padding: 10px 16px; border-radius: 10px; border: none;
+      background: linear-gradient(135deg, var(--accent-2), var(--accent));
+      font-weight: 600; cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+    .error { color: #b04b5c; font-size: 14px; opacity: 0; transition: opacity 0.2s; }
+    .error.show { opacity: 1; }
+
+    /* Sections */
+    .section { margin: 24px 0; background: rgba(255,255,255,0.6);
+      border-radius: 18px; box-shadow: var(--shadow-soft); }
+    .section-inner { padding: 26px; }
+
+    .hero { text-align: center; padding: 48px 26px; }
+    .hero h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 800; }
+    .hero p { font-size: 18px; margin-top: 10px; }
+
+    .cards { display: grid; gap: 14px; }
+    @media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
+    .card { background: var(--card); border-radius: 16px; box-shadow: var(--shadow-soft); padding: 18px; }
+
+    .promise { text-align: center; font-style: italic; font-size: 17px; line-height: 1.8; color: #5a3b45; }
+
+    /* Vintage Letter */
+    .letter {
+      background: #fffdf8;
+      border: 2px solid #e0d5c0;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 28px;
+      font-family: "Georgia", serif;
+      color: #4a3c2a;
+      line-height: 1.8;
+      position: relative;
+    }
+    .letter::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 1px dashed #d2c5a8;
+      border-radius: 12px;
+      pointer-events: none;
+    }
+    .letter h2 {
+      text-align: center;
+      font-family: "Cursive", "Brush Script MT", cursive;
+      margin-bottom: 20px;
+      color: #5a3b45;
+    }
+    .letter-footer {
+      margin-top: 24px;
+      text-align: right;
+      font-style: italic;
+      color: #7a6a6f;
+    }
+
+    .surprise-box { background: var(--card); border-radius: 16px; box-shadow: var(--shadow-soft); padding: 18px; text-align: center; }
+    .surprise-note { font-size: 15px; color: var(--muted); }
+
+    footer { text-align: center; color: #7a6a6f; font-size: 13px; padding: 22px; }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- Password Gate -->
+  <div id="gate" class="gate-wrap">
+    <div class="gate-card">
+      <div class="gate-title">For Himaluuu 💛</div>
+      <div class="gate-subtitle">This page is only for you.</div>
+      <div class="gate-subtitle-2">~with love haana.</div>
+      <form id="gateForm" class="gate-form">
+        <input id="passwordInput" type="password" class="input" placeholder="Enter password" required />
+        <button type="submit" class="btn">Enter</button>
+        <div id="error" class="error"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="content" class="container hidden">
+    <section class="section hero">
+      <h1>Happy 18th Birthday, Himaaaaa ❤️</h1>
+      <p>Funny. Soft. Caring. My favourite.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <h2>About him</h2>
+        <div class="cards">
+          <div class="card">
+            <p>He roasts me. Sometimes his words sting more than he realizes, and yet—somehow—we find our way back to each other.</p>
+            <p>We always end up best friends again, choosing softness after all the noise.</p>
+          </div>
+          <div class="card">
+            <p>Even when he has nothing to do with my problems, he is the only person I want behind me—steady, warm, and unfailingly present.</p>
+            <p>And we had plenty of memories in our intermediate—the stairs, the midnight calls, and the ending exam centre fun.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vintage Letter Section -->
+    <section class="section">
+      <div class="section-inner letter">
+        <h2>To my dearest boy</h2>
+        <p>
+          Wishing you the best birthday Himaaaaaaaa. Hope you will succeed in everything you do. Hope you really get all the happiness and love from you loved ones.<br><br>
+          Hope you do well in studies! Inkaaaa em cheppali.....??<br><br>
+          You have became one of the most important person in my life..! Thank youuuuuuuu for making my days more happier.<br><br>
+          No matter whatever happens, I promise you I will always be there with you in your good times and bad times.<br><br>
+          Asalu first lo mokam kuda chudali Ani anpinchedhi kaadhu,kani ippudu okka roju kuda chudakunda undalenu..<br><br>
+          Recent ga ninnu nenu adiina kadha why only me as your bestfriend Ani...what is so special about me Ani adigthe nuv sarriga answer cheyyalekapoinav...<br><br>
+          But na daggara answer undhi....<br><br>
+          Why only Himacharan?? Ani ante....           You always treat me so special..!<br><br>
+          chala irritate chesinav kani chala Baga nachinavi kudaa..<br><br>
+          I really love the way you care about me.<br><br>
+          Time kudurchukoni mari natho matladadaniki try chesthaavu.<br><br>
+          • Nenu entha irritate chesina baristhaavu.<br><br>
+          Anniti kante ekkuva ento telsaaa, Nitho matladithe Naku headache kuda raadhu... 
+          Okavela headache unna kuda nitho matladithe nak nrml avthadhi...<br><br>
+          Out of everything I said before, this is my most favourite..<br><br>
+          "Andhari kante Naku first priority isthav." This makes me feel soooo special. 
+          Hope manam till the end inthe close ga undali..<br><br>
+          Nuvvu nannu anthe special ga treat cheyyali.<br><br>
+          You really mean a lot to me (maatallo cheppaleni antha lagaa).<br><br>
+          Diamond raa nuvvu.<br><br>
+          And finally cheppedhi enti ante, Naku nachani panulu cheyyavu Ani korukuntunnanu.. 
+          Na moon ki light iche sun kante bright ga shine avvali...!!!!!!!
+        </p>
+        <div class="letter-footer">~yours truly SHRAVYA</div>
+      </div>
+    </section>
+
+    <!-- Promise Section -->
+    <section class="section">
+      <div class="section-inner">
+        <h2>My Promise to you</h2>
+        <p class="promise">
+          I promise that I will be there with you,<br />
+          in your good times and in your bad times.<br />
+          No matter whatever you are going through remember you have me always by your side.
+        </p>
+      </div>
+    </section>
+
+    <!-- Surprise Message -->
+    <section class="section">
+      <div class="section-inner">
+        <h2>For you 💛</h2>
+        <div id="surprise" class="surprise-box">
+          <p id="surpriseNote" class="surprise-note">Checking date…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with so much love by Shravya</footer>
+
+  <script>
+    const gate = document.getElementById('gate');
+    const content = document.getElementById('content');
+    const form = document.getElementById('gateForm');
+    const input = document.getElementById('passwordInput');
+    const error = document.getElementById('error');
+    const CORRECT_PW = 'haana27';
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (input.value.trim() !== CORRECT_PW) {
+        error.textContent = 'That didn’t feel right. Try again, gently.';
+        error.classList.add('show');
+        return;
+      }
+      error.textContent = '';
+      error.classList.remove('show');
+      gate.remove();
+      content.classList.remove('hidden');
+    });
+
+    // Surprise message
+    const surpriseNote = document.getElementById('surpriseNote');
+    const now = new Date();
+    const BDAY_MONTH = 11; // December
+    const BDAY_DAY = 27;
+    const isBeforeBirthday =
+      now.getMonth() < BDAY_MONTH ||
+      (now.getMonth() === BDAY_MONTH && now.getDate() < BDAY_DAY);
+
+    if (isBeforeBirthday) {
+      surpriseNote.textContent = 'Come back on your birthday 🎁';
+    } else {
+      surpriseNote.innerHTML = `
+        You don’t need to be perfect.<br />
+        You are deeply valued and cared for.<br />
+        You are always loved by me.<br />
+        I’m proud of you.
+      `;
+    }
+  </script>
+</body>
+</html>
